@@ -20,7 +20,9 @@ Press **−** to open the map. Hold the shoulder button first, then click both s
 | Save | **L** | Green **SAVED** |
 | Load | **R** | Blue **LOADED** |
 
-![Saving by a door, walking into another room and loading back at the door](docs/media/demo.gif)
+<video width="640" src="https://git.syntaxbyexample.com/intpa/prime4-pause-save/media/blob/d878317c7992bc99cc2093ac2e17452d7e7a8669" aria-label="Saving by a door, walking into another room and loading back at the door" autoplay muted loop playsinline controls></video>
+
+[Open the clip](docs/media/demo.mp4)
 
 The game reloads its normal save and the mod restores your position. Enemies and scripted events follow normal reload rules. Save on stable ground and avoid boss fights.
 
