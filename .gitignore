@@ -1,0 +1,8 @@
+dist/
+hold-L/
+*.nso
+*.nsp
+*.bin
+main
+__pycache__/
+HANDOFF.md
